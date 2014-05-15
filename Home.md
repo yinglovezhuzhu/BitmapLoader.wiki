@@ -13,9 +13,9 @@ BitmapLoader的使用非常简单，根据bitmapfun原有的功能进行修改�
 
 ***
 ## 常见问题及解决方案
-* **[常见问题列表](https://github.com/yinglovezhuzhu/bitmapfun/wiki/%E5%B8%B8%E8%A7%81%E9%97%AE%E9%A2%98%E5%8F%8A%E8%A7%A3%E5%86%B3%E6%96%B9%E6%A1%88)**
-* **[RejectedExecutionException问题](https://github.com/yinglovezhuzhu/bitmapfun/wiki/RejectedExecutionException%E9%97%AE%E9%A2%98)**
-* **[PNG图片黑底问题](https://github.com/yinglovezhuzhu/bitmapfun/wiki/PNG%E5%9B%BE%E7%89%87%E9%BB%91%E5%BA%95%E9%97%AE%E9%A2%98)**
+* **[常见问题列表](https://github.com/yinglovezhuzhu/bitmaploader/wiki/%E5%B8%B8%E8%A7%81%E9%97%AE%E9%A2%98%E5%8F%8A%E8%A7%A3%E5%86%B3%E6%96%B9%E6%A1%88)**
+* **[RejectedExecutionException问题](https://github.com/yinglovezhuzhu/bitmaploader/wiki/RejectedExecutionException%E9%97%AE%E9%A2%98)**
+* **[PNG图片黑底问题](https://github.com/yinglovezhuzhu/bitmaploader/wiki/PNG%E5%9B%BE%E7%89%87%E9%BB%91%E5%BA%95%E9%97%AE%E9%A2%98)**
 
 
 
