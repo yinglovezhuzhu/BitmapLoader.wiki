@@ -4,7 +4,7 @@
 这个问题是因为加载了同一张图片（url相同）的不同尺寸，而且在本地DiskCache的目录也一致造成的，由于DiskCache的缓存机制，相同的图片在相同的目录下不会缓存两个文件<br>
 
 * **解决办法：** <br>
-可以通过设置缓存图片DiskCache的目录来解决。。如下：<br><br>
+可以通过设置缓存图片DiskCache的目录来解决。如下：<br><br>
 
 ImageCacheParams cacheParams = new ImageCacheParams("thumb");<br>
 cacheParams.memCacheSize = 1024 * 1024 * Utils.getMemoryClass(context) / 2;<br>
