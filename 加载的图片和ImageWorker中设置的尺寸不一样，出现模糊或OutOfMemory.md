@@ -20,8 +20,8 @@ ImageWorker mAvatarFetcher = new ImageFetcher(this, 150);<br>
 mAvatarFetcher.setLoadingImage(R.drawable.avatar_default);<br>
 mAvatarFetcher.setImageCache(new ImageCache(this, cacheParams2));<br><br>
 
- 这样，就不会有DiskCache缓存的影响，每次加载图片都是从HttpCache中加载已下载的图片（未下载或者已经删除，重新下载），这样有有点也有缺点，如果一些图片不是经常性重复使用的（比如某些大图），还是可以的，如果是经常性使用的大图，这个方法也会加大一定的流量损耗，针对这个问题，你可以把经常性循环使用的那个图片的cacheParams2.diskCacheEnabled = true，因为一个图片加载器有DiskCache是不会受到干扰的。<br><br>
+&nbsp;&nbsp;&nbsp;&nbsp;这样，就不会有DiskCache缓存的影响，每次加载图片都是从HttpCache中加载已下载的图片（未下载或者已经删除，重新下载），这样有有点也有缺点，如果一些图片不是经常性重复使用的（比如某些大图），还是可以的，如果是经常性使用的大图，这个方法也会加大一定的流量损耗，针对这个问题，你可以把经常性循环使用的那个图片的cacheParams2.diskCacheEnabled = true，因为一个图片加载器有DiskCache是不会受到干扰的。<br><br>
 
-&nbsp;综上所述，在不是经常性循环使用的图片（例如一些大图的浏览），可以关闭DiskCache，经常循环使用的图片（例如头像），启用DiskCache。这样可以解决以上的问题。
+&nbsp;&nbsp;&nbsp;&nbsp;综上所述，在不是经常性循环使用的图片（例如一些大图的浏览），可以关闭DiskCache，经常循环使用的图片（例如头像），启用DiskCache。这样可以解决以上的问题。
 
-<font color="#FF0000" size="3"> 注意：用ImageResizer加载图片是加载本地的图片，这个可以考虑禁用DiskCache，不但可以省去不必要的缓冲浪费存储空间，也可以避免了以上所说的问题。</font>
+<font color="#FF0000" size="3"> &nbsp;&nbsp;&nbsp;&nbsp;注意：用ImageResizer加载图片是加载本地的图片，这个可以考虑禁用DiskCache，不但可以省去不必要的缓冲浪费存储空间，也可以避免了以上所说的问题。</font>
